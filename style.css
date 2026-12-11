@@ -1,0 +1,65 @@
+html {
+    background-image: url("https://i.pinimg.com/1200x/51/c6/6e/51c66e38e6048d62f5716dec5cce7ddb.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    width: 90vh;
+    height: 100vh;
+    background-image: url("https://i.pinimg.com/736x/5b/45/90/5b4590e5932d003b301dd530dd44ef95.jpg");
+    background-size:contain;
+    opacity:0.8;
+    border: 3px solid black;
+    box-shadow: 5px 5px 8px rgb(0, 0, 0);
+    border-radius: 5px;
+}
+
+.header {
+    background-image: url("https://cdn.corenexis.com/f/04WBOyob.jpg");
+    width: 90vh;
+    height: 23vh;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 3px solid black;
+}
+
+.header h1 {
+    font-size: 3rem;
+    text-align: center;
+    font-family: "FaithCollapsing";
+    color: rgb(0, 0, 0);
+     text-shadow:
+        -1px -1px 0 rgb(255, 255, 255),
+         1px -1px 0 rgb(255, 255, 255),
+        -1px  1px 0 rgb(255, 255, 255),
+         1px  1px 0 rgb(255, 255, 255);
+     letter-spacing: 3px;
+}
+
+.image-hover {
+    width: 70px;
+    height:80px;
+    background-image: url("https://64.media.tumblr.com/cb15234ebc6cd21a6abd76c2d782454c/371e65f97d0cb18a-b3/s100x200/e21a9960c9d699d4bd51a99e10bf4aee063ad56b.gifv");
+    background-size: cover;
+    position: relative;
+    left: 32vh;
+    top: 7vh;
+}
+
+.image-hover:hover {
+    background-image: url("https://64.media.tumblr.com/e560899a4812c2a8cfdf0fb635c5ef4b/371e65f97d0cb18a-16/s540x810/5ed02bb7755ebe53ec031c271d81ffc1fcaf0348.gifv");
+    width:70px;
+    height:80px;
+    background-size: cover;
+}
+
+@font-face {
+    font-family: "FaithCollapsing";
+    src: url("fonts/Faith Collapsing.ttf");
+} 
