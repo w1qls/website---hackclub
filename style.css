@@ -7,16 +7,24 @@ html {
 }
 
 .container {
-    display: flex;
+    display: grid;
     width: 90vh;
-    height: 100vh;
+    height: auto;
     background-image: url("https://i.pinimg.com/736x/5b/45/90/5b4590e5932d003b301dd530dd44ef95.jpg");
     background-size:contain;
     opacity:0.8;
     border: 3px solid black;
     box-shadow: 5px 5px 8px rgb(0, 0, 0);
     border-radius: 5px;
+     grid-template-areas: 
+        "header header"
+        "nav nav"
+        "container2 about-me"
+        "socials socials";
+        overflow: hidden;
 }
+
+
 
 .header {
     background-image: url("https://cdn.corenexis.com/f/04WBOyob.jpg");
@@ -27,6 +35,7 @@ html {
     justify-content: center;
     align-items: center;
     border-bottom: 3px solid black;
+    grid-area: header;
 }
 
 .header h1 {
@@ -48,7 +57,7 @@ html {
     background-image: url("https://64.media.tumblr.com/cb15234ebc6cd21a6abd76c2d782454c/371e65f97d0cb18a-b3/s100x200/e21a9960c9d699d4bd51a99e10bf4aee063ad56b.gifv");
     background-size: cover;
     position: relative;
-    left: 32vh;
+    left: 31vh;
     top: 7vh;
 }
 
@@ -63,3 +72,102 @@ html {
     font-family: "FaithCollapsing";
     src: url("fonts/Faith Collapsing.ttf");
 } 
+
+.about-me {
+width: 40vh;
+height: 30vh;
+ overflow: auto;
+ grid-area: about-me;
+ padding: 0;
+ margin-left: 10px;
+ position: relative;
+ right: 65vh;
+  scrollbar-width: none; 
+  -ms-overflow-style: none;   
+}
+
+.scrollable::-webkit-scrollbar {
+  display: none;
+}
+
+.about-me p {
+    color: white; 
+    text-align: center;
+   
+}
+
+.profile {
+    width: 25vh;
+    height: 40vh;
+    grid-area: container2;
+    background-color: #2b2b2bcb;
+    border-right:1px solid #000000;
+
+}
+
+.socials {
+    width: 25vh;
+    height: 40vh;
+    background-color: #2b2b2bcb;
+    grid-area: socials;
+    border-right: 1px solid #000000; 
+}
+
+.socials a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-size: 1.5rem;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.socials a:hover {
+    color: rgb(255, 0, 0);
+    font-size: 1.8rem;
+}
+
+.profile img {
+    width: 15vh;
+    height: 15vh;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.profile p {
+    color: white;
+padding-left: 10px;
+}
+
+li {
+    grid-area: nav;
+    display: inline-block;
+    font-size: 1rem;
+    padding-left: 20px;
+    margin-top: 3px;
+    margin-bottom: 3px;
+}
+
+ul {
+    background-color: rgb(29, 29, 29);
+    width: 90vh;
+      text-align: center;
+      padding: 0;
+      margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+  
+}
+
+nav a:hover {
+    color: rgb(175, 175, 175);
+}
+
+.about-me h2 {
+    text-align: center;
+    color: white;
+    font-size: 1.5rem;
+}
