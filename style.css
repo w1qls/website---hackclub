@@ -9,7 +9,7 @@ html {
 .container {
     display: grid;
     width: 90vh;
-    height: auto;
+    height: 107vh;
     background-image: url("https://i.pinimg.com/736x/5b/45/90/5b4590e5932d003b301dd530dd44ef95.jpg");
     background-size:contain;
     opacity:0.8;
@@ -20,7 +20,9 @@ html {
         "header header"
         "nav nav"
         "container2 about-me"
-        "socials socials";
+        "socials socials"
+        "side-right side-right"
+        "stamps stamps";
         overflow: hidden;
 }
 
@@ -73,6 +75,15 @@ html {
     src: url("fonts/Faith Collapsing.ttf");
 } 
 
+@font-face {
+    font-family: "Cavalhatriz";
+    src: url("fonts/Cavalhatriz.ttf");
+}
+
+@font-face {
+    font-family: "Minecraft";
+    src: url("fonts/Minecraft.ttf");
+}
 .about-me {
 width: 40vh;
 height: 30vh;
@@ -80,6 +91,7 @@ height: 30vh;
  grid-area: about-me;
  padding: 0;
  margin-left: 10px;
+ margin-right: 10px;
  position: relative;
  right: 65vh;
   scrollbar-width: none; 
@@ -102,6 +114,7 @@ height: 30vh;
     grid-area: container2;
     background-color: #2b2b2bcb;
     border-right:1px solid #000000;
+    overflow: hidden;
 
 }
 
@@ -116,27 +129,53 @@ height: 30vh;
 .socials a {
     display: block;
     text-decoration: none;
-    color: black;
+    color: rgb(161, 161, 161);
     font-size: 1.5rem;
     padding-left: 20px;
     padding-top: 20px;
 }
 
 .socials a:hover {
-    color: rgb(255, 0, 0);
-    font-size: 1.8rem;
+    color: rgb(255, 255, 255);
+    font-size: 1.7rem;
 }
 
 .profile img {
     width: 15vh;
     height: 15vh;
     border-radius: 50%;
-    padding: 10px;
+    padding: 10px; 
+    filter: grayscale(50%);
 }
 
 .profile p {
     color: white;
-padding-left: 10px;
+    padding-left: 10px;
+    font-family: "Minecraft";
+    overflow: hidden;            
+    width: 0;
+    white-space: nowrap;
+    border-right: 3px solid currentColor;
+
+    animation:
+    typing 5.5s steps(29, end) infinite,
+    blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 29ch;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
 }
 
 li {
@@ -168,6 +207,57 @@ nav a:hover {
 
 .about-me h2 {
     text-align: center;
-    color: white;
+    color: rgb(116, 116, 116);
     font-size: 1.5rem;
+    font-family: "Cavalhatriz";
+    letter-spacing: 5px;
+    text-shadow:
+        -1px -1px 0 rgb(255, 255, 255),
+         1px -1px 0 rgb(255, 255, 255),
+        -1px  1px 0 rgb(255, 255, 255),
+         1px  1px 0 rgb(255, 255, 255);
 }
+
+.side-right {
+    width:25vh;
+    height:80vh;
+    grid-area: side-right;
+    background-color: #2b2b2bcb;
+    position: relative;
+    bottom: 80vh;
+    left: 64.9vh;
+    border-left: 1px solid #000000;
+    padding:0;
+    margin-left: 20px;
+
+}
+
+.about-me h4 {
+    text-align: center;
+    color: black;
+   text-shadow:
+        -1px -1px 0 rgb(255, 255, 255),
+         1px -1px 0 rgb(255, 255, 255),
+        -1px  1px 0 rgb(255, 255, 255),
+         1px  1px 0 rgb(255, 255, 255);
+}
+  
+.cat-img img {
+ width:20.9vh;
+ height:12vh;
+}
+
+.stamps {
+    width:41vh;
+    height: 20vh;
+    grid-area: stamps;
+    position: relative;
+    bottom:130vh;
+    left:25vh;
+    overflow: auto;
+    scrollbar-width: none; 
+  -ms-overflow-style: none; 
+  padding-left:11px;
+  padding-top: 5px;
+}
+
