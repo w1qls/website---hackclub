@@ -10,6 +10,12 @@ features:
 - mood status that has a typing animation
 - scrollable about me section and sticker section
 - links to my socials, including: tiktok, insta, discord, slack
+- music player
+- spider page with (cooming soon) information about spiders
+
+future features:
+- persobal blog from me
+- (daily) new spider information and pictures
 
 to be able to use and view the website you just need to click on the given link, no downloading needed
 

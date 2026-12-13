@@ -1,0 +1,20 @@
+html {
+    background-image: url("https://i.pinimg.com/originals/dc/64/51/dc6451bc1b9766fa0a6e8dced8fbb6e4.gif");
+    background-size: cover;
+}
+
+body p {
+    font-size: 3rem;
+    text-align: center;
+    color: aliceblue;
+}
+
+.spider-pic video {
+height: 60vh;
+width: 30vh;
+}
+
+.spider-pic img {
+    height: 50vh;
+    width: 30vh;
+}
