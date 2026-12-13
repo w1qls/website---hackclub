@@ -1,7 +1,7 @@
 # website---hackclub
 A website about myself, get to know me better.
 
-the purpose of this website is to learn more about me but to also show my own interests to people, as well as to learn more about html and css
+the purpose of this website is for people to learn more about me, while also giving myself the chance to show my interests, and to learn more about html and css
 
 link to the website: https://tliltocatl.neocities.org/
 
