@@ -11,4 +11,6 @@ features:
 - scrollable about me section and sticker section
 - links to my socials, including: tiktok, insta, discord, slack
 
-credits: pictures are from pinterest and tumblr (you can see all links when inspecting the website and clicking on a picture)
+to be able to use and view the website you just need to click on the given link, no downloading needed
+
+credits: pictures are from pinterest and tumblr (you can see all links when inspecting the website and clicking on a certain picture), profile picture is my own picture.
