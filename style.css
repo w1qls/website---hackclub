@@ -261,3 +261,40 @@ nav a:hover {
   padding-top: 5px;
 }
 
+.custom-player {
+    background-image: url("https://i.pinimg.com/1200x/22/05/19/220519d05998521b830eeb607e687fe4.jpg");
+    width:40vh;
+    height:20vh;
+    position: absolute;
+    background-size: cover;
+    top:20vh;
+    left:6vh;
+    box-shadow: 7px 7px 15px black;
+    border-radius: 10px;
+}
+
+#playButton {
+    position: relative;
+    bottom:20px;
+    left:165px;
+}
+
+.custom-player p {
+    grid-area: title;
+    text-align: center;
+    font-family: Cavalhatriz;
+    font-size: 1.9rem;
+}
+
+#progress {
+  justify-content: center;
+  position: relative;
+  bottom:40px;
+  left:70px;
+}
+
+.custom-player h5 {
+    text-align: center;
+    position: relative;
+    top: -30px;
+}

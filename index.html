@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Tliltocatl</title>
         <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
     </head>
     <body>
         <div class="container">
@@ -60,5 +61,22 @@
             <img src="https://64.media.tumblr.com/308db021261bdb42608f8d1473ecec7f/bf7763332c216e39-3c/s250x400/80d0b55f9ee6c5acfc0d90d71a766f43d308ecd2.webp">
            </div>
     </div>
+
+<div class="custom-player">
+    <p>For You I Hold My Breath</p>
+    <h5>Katie Jane Garside</h5>
+  <button id="playButton" type="button">Play</button>
+
+  <input
+    id="progress"
+    type="range"
+    min="0"
+    max="100"
+    value="0"
+    aria-label="Audio progress"
+  >
+    
+  <audio id="audio" src="https://files.catbox.moe/6ous3e.mp3"></audio>
+</div>
 </body>
 </html>
