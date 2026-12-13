@@ -14,3 +14,9 @@ features:
 to be able to use and view the website you just need to click on the given link, no downloading needed
 
 credits: pictures are from pinterest and tumblr (you can see all links when inspecting the website and clicking on a certain picture), profile picture is my own picture.
+
+
+https://github.com/user-attachments/assets/a880e0dd-b390-4ab0-8929-1c2b6294fae0
+
+
+
